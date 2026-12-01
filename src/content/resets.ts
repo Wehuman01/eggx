@@ -13,7 +13,7 @@
 import { validateResets, type ResetSnapshot } from "../lib/resets";
 
 export const resetSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-01T10:33:48.883+08:00",
+  "checkedAt": "2026-12-01T14:15:32.535+08:00",
   "historyFrom": "2026-10-11T12:01:09.000+08:00",
   "source": "https://codex-resets.com",
   "curator": "codex-resets.com"
@@ -21,6 +21,25 @@ export const resetSnapshot: ResetSnapshot = {
 
 export const resets = validateResets(
 [
+  {
+    "id": "2127647342405054646",
+    "type": "reset",
+    "status": "announced",
+    "scope": null,
+    "confirmedAt": null,
+    "occurredOn": null,
+    "scheduleFrom": null,
+    "scheduleThrough": null,
+    "posts": [
+      {
+        "stage": "announce",
+        "publishedAt": "2026-12-01T14:13:50.000+08:00",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "zh": null,
+        "en": "Global reset tomorrow around 4pm PST. We're so back"
+      }
+    ]
+  },
   {
     "id": "2125853628250599730",
     "type": "card",
