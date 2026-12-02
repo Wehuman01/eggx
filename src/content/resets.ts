@@ -13,7 +13,7 @@
 import { validateResets, type ResetSnapshot } from "../lib/resets";
 
 export const resetSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-02T05:30:53.013+08:00",
+  "checkedAt": "2026-12-02T12:45:02.182+08:00",
   "historyFrom": "2026-10-11T12:01:09.000+08:00",
   "source": "https://codex-resets.com",
   "curator": "codex-resets.com"
@@ -22,7 +22,7 @@ export const resetSnapshot: ResetSnapshot = {
 export const resets = validateResets(
 [
   {
-    "id": "2127647342405054646",
+    "id": "2127987172976529572",
     "type": "reset",
     "status": "announced",
     "scope": null,
@@ -33,10 +33,10 @@ export const resets = validateResets(
     "posts": [
       {
         "stage": "announce",
-        "publishedAt": "2026-12-01T14:13:50.000+08:00",
-        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "publishedAt": "2026-12-02T12:44:12.000+08:00",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
         "zh": null,
-        "en": "Global reset tomorrow around 4pm PST. We're so back"
+        "en": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility."
       }
     ]
   },
