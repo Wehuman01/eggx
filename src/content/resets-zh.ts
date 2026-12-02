@@ -9,7 +9,7 @@
 import type { ResetSnapshot } from "../lib/resets";
 
 export const resetZhSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-01T15:20:42.569+08:00",
+  "checkedAt": "2026-12-02T13:00:28.363+08:00",
   "historyFrom": "2026-04-15T00:00:00.000+08:00",
   "source": "https://aihot.news/codex-reset",
   "curator": "AIHOT"
@@ -17,6 +17,7 @@ export const resetZhSnapshot: ResetSnapshot = {
 
 export const resetZh: Record<string, string> = {
   "2127647342405054646": "全球重置将在明天太平洋时间下午4点左右进行。",
+  "2127987172976529572": "明天，我们再重置一次。就只说会在当天结束前（EOD）完成，不给具体时间，好留一点灵活性。",
   "2125784147889393806": "作为对这次错误致歉的一点小心意，我们将为 Go、Plus、Pro 和 Business 的所有用户增加一张可留存的重置卡。",
   "2125853628250599730": "Banked 重置已上线",
   "2125299248782778588": "我们为你们准备了两样小东西：一张储备重置卡，以及截至 12 月 31 日不额外收费的快速模式。",
