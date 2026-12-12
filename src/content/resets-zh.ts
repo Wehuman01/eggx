@@ -9,7 +9,7 @@
 import type { ResetSnapshot } from "../lib/resets";
 
 export const resetZhSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-12T05:22:00.065+08:00",
+  "checkedAt": "2026-12-12T19:22:00.052+08:00",
   "historyFrom": "2026-04-15T00:00:00.000+08:00",
   "source": "https://aihot.news/codex-reset",
   "curator": "AIHOT"
@@ -17,6 +17,7 @@ export const resetZhSnapshot: ResetSnapshot = {
 
 export const resetZh: Record<string, string> = {
   "2131494304573215049": "重置最迟会在太平洋时间晚上 8 点前到位。尽情享受吧。",
+  "2131602423676641488": "重置已落地。",
   "2127987172976529572": "下发多花了一点时间，但全部完成了。",
   "2128395632465576043": "我的 dot 刚刚确认重置已经完成",
   "2127647342405054646": "全球重置将在明天太平洋时间下午4点左右进行。",
