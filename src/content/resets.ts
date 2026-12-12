@@ -13,7 +13,7 @@
 import { validateResets, type ResetSnapshot } from "../lib/resets";
 
 export const resetSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-12T05:01:15.461+08:00",
+  "checkedAt": "2026-12-12T12:09:46.000+08:00",
   "historyFrom": "2026-10-11T12:01:09.000+08:00",
   "source": "https://codex-resets.com",
   "curator": "codex-resets.com"
@@ -21,25 +21,6 @@ export const resetSnapshot: ResetSnapshot = {
 
 export const resets = validateResets(
 [
-  {
-    "id": "2131494304573215049",
-    "type": "reset",
-    "status": "announced",
-    "scope": null,
-    "confirmedAt": null,
-    "occurredOn": null,
-    "scheduleFrom": null,
-    "scheduleThrough": null,
-    "posts": [
-      {
-        "stage": "announce",
-        "publishedAt": "2026-12-12T05:00:18.000+08:00",
-        "url": "https://x.com/thsottiaux/status/2131494304573215049",
-        "zh": null,
-        "en": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy."
-      }
-    ]
-  },
   {
     "id": "2128395632465576043",
     "type": "reset",
