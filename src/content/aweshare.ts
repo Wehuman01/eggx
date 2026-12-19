@@ -9,7 +9,7 @@ import { validateAweshareCatalog, type AweshareSnapshot } from "../lib/aweshare"
 
 export const aweshareSnapshot: AweshareSnapshot = {
   "hubUrl": "https://aweshare.wehuman.top",
-  "checkedAt": "2026-12-19T07:51:50.334Z",
+  "checkedAt": "2026-12-19T14:07:06.043Z",
   "count": 22
 };
 
@@ -53,12 +53,12 @@ export const aweshareOfferings = validateAweshareCatalog(
       "openai-chat"
     ],
     "status": "online",
-    "hubCheckAt": "2026-12-16T09:33:33.467Z",
+    "hubCheckAt": "2026-12-19T08:29:07.316Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
     "maxConcurrentUsers": 5,
     "dailyTokens": 20000000,
-    "usedDailyTokens": 0,
+    "usedDailyTokens": 3770750,
     "shareState": null
   },
   {
@@ -209,12 +209,12 @@ export const aweshareOfferings = validateAweshareCatalog(
       "openai-chat"
     ],
     "status": "online",
-    "hubCheckAt": "2026-12-19T06:13:44.797Z",
+    "hubCheckAt": "2026-12-19T08:20:33.399Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
     "maxConcurrentUsers": 3,
     "dailyTokens": 10000000,
-    "usedDailyTokens": 9499335,
+    "usedDailyTokens": 10170209,
     "shareState": null
   },
   {
@@ -223,8 +223,8 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-responses"
     ],
-    "status": "offline",
-    "hubCheckAt": "2026-11-23T10:40:55.042Z",
+    "status": "online",
+    "hubCheckAt": "2026-12-15T16:46:04.456Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
     "maxConcurrentUsers": 2,
@@ -238,7 +238,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-responses"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-12-15T16:48:37.653Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -253,7 +253,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-chat"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-12-08T15:50:32.347Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -268,7 +268,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-responses"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-12-15T17:34:26.752Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -283,7 +283,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-responses"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-11-23T10:41:10.209Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -298,7 +298,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-chat"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-12-04T15:32:02.412Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 2,
@@ -313,7 +313,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-chat"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-11-23T10:41:14.169Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -328,7 +328,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-chat"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-11-23T10:41:16.473Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
@@ -343,7 +343,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "protocols": [
       "openai-chat"
     ],
-    "status": "offline",
+    "status": "online",
     "hubCheckAt": "2026-11-23T10:41:18.764Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
