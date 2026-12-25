@@ -9,7 +9,7 @@ import { validateAweshareCatalog, type AweshareSnapshot } from "../lib/aweshare"
 
 export const aweshareSnapshot: AweshareSnapshot = {
   "hubUrl": "https://aweshare.wehuman.top",
-  "checkedAt": "2026-12-25T13:42:01.620Z",
+  "checkedAt": "2026-12-25T19:49:31.476Z",
   "count": 22
 };
 
