@@ -13,7 +13,7 @@
 import { validateResets, type ResetSnapshot } from "../lib/resets";
 
 export const resetSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-27T07:45:19.464+08:00",
+  "checkedAt": "2026-12-27T13:56:17.442+08:00",
   "historyFrom": "2026-10-11T12:01:09.000+08:00",
   "source": "https://codex-resets.com",
   "curator": "codex-resets.com"
@@ -21,6 +21,44 @@ export const resetSnapshot: ResetSnapshot = {
 
 export const resets = validateResets(
 [
+  {
+    "id": "2136995950824673692",
+    "type": "reset",
+    "status": "announced",
+    "scope": null,
+    "confirmedAt": null,
+    "occurredOn": null,
+    "scheduleFrom": null,
+    "scheduleThrough": null,
+    "posts": [
+      {
+        "stage": "announce",
+        "publishedAt": "2026-12-27T09:21:52.000+08:00",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "zh": null,
+        "en": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST."
+      }
+    ]
+  },
+  {
+    "id": "2136995593327456383",
+    "type": "reset",
+    "status": "confirmed",
+    "scope": null,
+    "confirmedAt": null,
+    "occurredOn": null,
+    "scheduleFrom": null,
+    "scheduleThrough": null,
+    "posts": [
+      {
+        "stage": "confirm",
+        "publishedAt": "2026-12-27T09:20:27.000+08:00",
+        "url": "https://x.com/thsottiaux/status/2136995593327456383",
+        "zh": null,
+        "en": "@YvonneL_YL Was stuck, got through"
+      }
+    ]
+  },
   {
     "id": "2136595292728484104",
     "type": "reset",
