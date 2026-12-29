@@ -13,7 +13,7 @@
 import { validateResets, type ResetSnapshot } from "../lib/resets";
 
 export const resetSnapshot: ResetSnapshot = {
-  "checkedAt": "2026-12-29T12:38:48.684+08:00",
+  "checkedAt": "2026-12-29T21:39:37.594+08:00",
   "historyFrom": "2026-10-11T12:01:09.000+08:00",
   "source": "https://codex-resets.com",
   "curator": "codex-resets.com"
@@ -37,6 +37,25 @@ export const resets = validateResets(
         "url": "https://x.com/thsottiaux/status/2137714741552595054",
         "zh": null,
         "en": "@mgeorgi We will reset again tomorrow"
+      }
+    ]
+  },
+  {
+    "id": "observed-2137685978311720999",
+    "type": "reset",
+    "status": "confirmed",
+    "scope": null,
+    "confirmedAt": null,
+    "occurredOn": null,
+    "scheduleFrom": null,
+    "scheduleThrough": null,
+    "posts": [
+      {
+        "stage": "confirm",
+        "publishedAt": "2026-12-29T08:00:00.000+08:00",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "zh": null,
+        "en": "Codex usage limits have been reset. Check your limits."
       }
     ]
   },
