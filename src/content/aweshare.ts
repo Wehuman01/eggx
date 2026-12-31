@@ -9,7 +9,7 @@ import { validateAweshareCatalog, type AweshareSnapshot } from "../lib/aweshare"
 
 export const aweshareSnapshot: AweshareSnapshot = {
   "hubUrl": "https://aweshare.wehuman.top",
-  "checkedAt": "2026-12-31T10:48:56.460Z",
+  "checkedAt": "2026-12-31T18:42:29.852Z",
   "count": 22
 };
 
@@ -136,7 +136,7 @@ export const aweshareOfferings = validateAweshareCatalog(
     "maxConcurrencyPerUser": 1,
     "maxConcurrentUsers": 2,
     "dailyTokens": 20000000,
-    "usedDailyTokens": 198,
+    "usedDailyTokens": 0,
     "shareState": null
   },
   {
