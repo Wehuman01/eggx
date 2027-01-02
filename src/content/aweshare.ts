@@ -9,7 +9,7 @@ import { validateAweshareCatalog, type AweshareSnapshot } from "../lib/aweshare"
 
 export const aweshareSnapshot: AweshareSnapshot = {
   "hubUrl": "https://aweshare.wehuman.top",
-  "checkedAt": "2027-01-02T06:04:54.188Z",
+  "checkedAt": "2027-01-02T13:39:04.114Z",
   "count": 22
 };
 
@@ -84,12 +84,12 @@ export const aweshareOfferings = validateAweshareCatalog(
       "openai-chat"
     ],
     "status": "online",
-    "hubCheckAt": "2027-01-01T04:05:48.464Z",
+    "hubCheckAt": "2027-01-02T08:01:58.826Z",
     "degradedSince": null,
     "maxConcurrencyPerUser": 1,
     "maxConcurrentUsers": 3,
     "dailyTokens": 10000000,
-    "usedDailyTokens": 0,
+    "usedDailyTokens": 3717981,
     "shareState": null
   },
   {
